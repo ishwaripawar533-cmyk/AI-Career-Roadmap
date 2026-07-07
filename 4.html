@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Career Roadmap</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#f5f7fb;
+}
+
+/* Navigation */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#0b3d91;
+padding:15px 8%;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:17px;
+}
+
+nav ul li a:hover{
+color:yellow;
+}
+
+/* Hero */
+
+.hero{
+background:linear-gradient(135deg,#0b3d91,#2196f3);
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+.hero h1{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+/* Progress Bar */
+
+.progress-container{
+width:90%;
+margin:30px auto;
+}
+
+.progress{
+width:100%;
+height:20px;
+background:#ddd;
+border-radius:20px;
+overflow:hidden;
+}
+
+.bar{
+height:100%;
+width:0%;
+background:#4CAF50;
+transition:1s;
+}
+
+#percent{
+text-align:center;
+margin-top:10px;
+font-size:18px;
+font-weight:bold;
+}
+
+/* Timeline */
+
+.timeline{
+position:relative;
+max-width:900px;
+margin:50px auto;
+padding:20px;
+}
+
+.timeline::after{
+content:'';
+position:absolute;
+width:6px;
+background:#0b3d91;
+top:0;
+bottom:0;
+left:50%;
+margin-left:-3px;
+}
+
+.step{
+position:relative;
+width:50%;
+padding:20px 40px;
+}
+
+.step.left{
+left:0;
+}
+
+.step.right{
+left:50%;
+}
+
+.content{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.content h2{
+color:#0b3d91;
+margin-bottom:10px;
+}
+
+.content ul{
+margin-left:20px;
+line-height:1.8;
+}
+
+.duration{
+margin-top:10px;
+background:#0b3d91;
+color:white;
+padding:8px;
+border-radius:6px;
+display:inline-block;
+}
+
+/* Circle */
+
+.step::after{
+content:'';
+position:absolute;
+width:20px;
+height:20px;
+background:#4CAF50;
+border:4px solid white;
+border-radius:50%;
+top:35px;
+right:-12px;
+z-index:1;
+}
+
+.right::after{
+left:-12px;
+}
+
+/* Footer */
+
+footer{
+background:#0b3d91;
+color:white;
+text-align:center;
+padding:20px;
+line-height:2;
+margin-top:40px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+margin-top:10px;
+}
+
+.timeline::after{
+left:25px;
+}
+
+.step{
+width:100%;
+padding-left:70px;
+padding-right:20px;
+left:0!important;
+margin-bottom:20px;
+}
+
+.step::after{
+left:16px;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">AI Career Roadmap</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="2.html">Career</a></li>
+<li><a href="3.html">Skills</a></li>
+<li><a href="4.html">Roadmap</a></li>
+<li><a href="5.html">Apportunities</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>AI Career Roadmap</h1>
+
+<p>Follow these seven steps to become an AI Professional.</p>
+
+</section>
+
+<div class="progress-container">
+
+<div class="progress">
+<div class="bar" id="bar"></div>
+</div>
+
+<p id="percent">0% Completed</p>
+
+</div>
+
+<div class="timeline">
+
+<div class="step left">
+<div class="content">
+<h2>Step 1 - Learn Programming</h2>
+<ul>
+<li>✔ Python</li>
+<li>✔ HTML & CSS</li>
+<li>✔ JavaScript</li>
+</ul>
+<p class="duration">Duration : 1–2 Months</p>
+</div>
+</div>
+
+<div class="step right">
+<div class="content">
+<h2>Step 2 - Learn Mathematics</h2>
+<ul>
+<li>✔ Statistics</li>
+<li>✔ Linear Algebra</li>
+<li>✔ Probability</li>
+</ul>
+<p class="duration">Duration : 1 Month</p>
+</div>
+</div>
+
+<div class="step left">
+<div class="content">
+<h2>Step 3 - Machine Learning</h2>
+<ul>
+<li>✔ Supervised Learning</li>
+<li>✔ Unsupervised Learning</li>
+<li>✔ Model Evaluation</li>
+</ul>
+<p class="duration">Duration : 2 Months</p>
+</div>
+</div>
+
+<div class="step right">
+<div class="content">
+<h2>Step 4 - Deep Learning</h2>
+<ul>
+<li>✔ Neural Networks</li>
+<li>✔ TensorFlow</li>
+<li>✔ PyTorch</li>
+</ul>
+<p class="duration">Duration : 2 Months</p>
+</div>
+</div>
+
+<div class="step left">
+<div class="content">
+<h2>Step 5 - Build Projects</h2>
+<ul>
+<li>Chatbot</li>
+<li>Face Detection</li>
+<li>Image Classifier</li>
+<li>Recommendation System</li>
+<li>Weather Predictor</li>
+</ul>
+</div>
+</div>
+
+<div class="step right">
+<div class="content">
+<h2>Step 6 - Create Portfolio</h2>
+<ul>
+<li>GitHub Projects</li>
+<li>Resume</li>
+<li>Certificates</li>
+<li>LinkedIn Profile</li>
+</ul>
+</div>
+</div>
+
+<div class="step left">
+<div class="content">
+<h2>Step 7 - Apply for Jobs</h2>
+<ul>
+<li>AI Developer</li>
+<li>ML Engineer</li>
+<li>Data Scientist</li>
+<li>Data Analyst</li>
+<li>AI Researcher</li>
+</ul>
+</div>
+</div>
+
+</div>
+
+<footer>
+
+<h3>AI Career Roadmap Project</h3>
+
+<p><strong>Developed By:</strong> Ms. Ishwari Pawar</p>
+
+<p><strong>College:</strong> K.B.P. Polytechnic, Satara</p>
+
+<p><strong>Course:</strong> AI for Software Development</p>
+
+<p><strong>Date:</strong> 29/06/2026</p>
+
+<p>© 2026 AI Career Roadmap | All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+let progress=0;
+
+let bar=document.getElementById("bar");
+let percent=document.getElementById("percent");
+
+let timer=setInterval(function(){
+
+progress++;
+
+bar.style.width=progress+"%";
+percent.innerHTML=progress+"% Completed";
+
+if(progress>=100){
+clearInterval(timer);
+}
+
+},25);
+
+</script>
+
+</body>
+</html>

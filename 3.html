@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills & Learning Resources</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f9ff;
+}
+
+/* Navigation */
+
+nav{
+background:#0b3d91;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:17px;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:yellow;
+}
+
+/* Hero */
+
+.hero{
+background:linear-gradient(135deg,#0b3d91,#42a5f5);
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+.hero h1{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+/* Search */
+
+.search{
+text-align:center;
+margin:30px;
+}
+
+.search input{
+width:350px;
+max-width:90%;
+padding:12px;
+border-radius:25px;
+border:2px solid #0b3d91;
+font-size:16px;
+}
+
+/* Cards */
+
+.container{
+width:90%;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+padding-bottom:40px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h2{
+color:#0b3d91;
+margin-bottom:15px;
+}
+
+.card h3{
+margin-top:15px;
+color:#1565c0;
+}
+
+.card ul{
+margin-left:20px;
+line-height:1.8;
+}
+
+/* Resources */
+
+.resources{
+width:90%;
+margin:auto;
+padding-bottom:40px;
+}
+
+.resources h1{
+text-align:center;
+color:#0b3d91;
+margin-bottom:25px;
+}
+
+.resource-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.resource-box{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.resource-box:hover{
+background:#0b3d91;
+color:white;
+}
+
+.resource-box h2{
+margin-bottom:15px;
+}
+
+/* Footer */
+
+footer{
+background:#0b3d91;
+color:white;
+text-align:center;
+padding:20px;
+line-height:2;
+margin-top:30px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+margin-top:10px;
+}
+
+nav ul li{
+margin:10px;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">AI Career Roadmap</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="2.html">Career</a></li>
+<li><a href="3.html">Skills</a></li>
+<li><a href="4.html">Roadmap</a></li>
+<li><a href="5.html">Apportunities</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>Skills & Learning Resources</h1>
+
+<p>Learn the essential skills required for a successful AI career.</p>
+
+</section>
+
+<div class="search">
+
+<input type="text" id="searchBox" placeholder="Search Skills">
+
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h2>🟢 Beginner Level</h2>
+
+<h3>Programming</h3>
+
+<ul>
+<li>Python</li>
+<li>JavaScript</li>
+<li>HTML</li>
+<li>CSS</li>
+</ul>
+
+<h3>Mathematics</h3>
+
+<ul>
+<li>Algebra</li>
+<li>Probability</li>
+<li>Statistics</li>
+</ul>
+
+<h3>Computer Science</h3>
+
+<ul>
+<li>Data Structures</li>
+<li>Algorithms</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🟡 Intermediate Level</h2>
+
+<h3>Machine Learning</h3>
+
+<ul>
+<li>Regression</li>
+<li>Classification</li>
+<li>Clustering</li>
+</ul>
+
+<h3>Deep Learning</h3>
+
+<ul>
+<li>Neural Networks</li>
+<li>CNN</li>
+<li>RNN</li>
+</ul>
+
+<h3>Databases</h3>
+
+<ul>
+<li>SQL</li>
+<li>MongoDB</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🔴 Advanced Level</h2>
+
+<ul>
+<li>Large Language Models (LLMs)</li>
+<li>Computer Vision</li>
+<li>Natural Language Processing</li>
+<li>Reinforcement Learning</li>
+<li>MLOps</li>
+<li>Cloud AI</li>
+</ul>
+
+</div>
+
+</div>
+
+<section class="resources">
+
+<h1>Recommended Learning Resources</h1>
+
+<div class="resource-grid">
+
+<div class="resource-box">
+
+<h2>🎓 Free Resources</h2>
+
+<ul>
+<li>YouTube</li>
+<li>freeCodeCamp</li>
+<li>Kaggle Learn</li>
+<li>Google AI Learning</li>
+</ul>
+
+</div>
+
+<div class="resource-box">
+
+<h2>💼 Paid Resources</h2>
+
+<ul>
+<li>Coursera</li>
+<li>Udemy</li>
+<li>edX</li>
+<li>DataCamp</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>AI Career Roadmap Project</h3>
+
+<p><strong>Developed By:</strong> Ms. Ishwari Pawar</p>
+
+<p><strong>College:</strong> K.B.P. Polytechnic, Satara</p>
+
+<p><strong>Course:</strong> AI for Software Development</p>
+
+<p><strong>Date:</strong> 29/06/2026</p>
+
+<p>© 2026 AI Career Roadmap | All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+const search=document.getElementById("searchBox");
+
+const cards=document.querySelectorAll(".card");
+
+search.addEventListener("keyup",function(){
+
+let value=this.value.toLowerCase();
+
+cards.forEach(card=>{
+
+if(card.innerText.toLowerCase().includes(value)){
+card.style.display="block";
+}
+else{
+card.style.display="none";
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Career Roadmap - Career Paths</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#f4f8fc;
+}
+
+/* Navigation */
+
+nav{
+    background:#0d47a1;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* Hero */
+
+.hero{
+    background:linear-gradient(135deg,#0d47a1,#42a5f5);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* Search */
+
+.search{
+    text-align:center;
+    margin:30px;
+}
+
+.search input{
+    width:350px;
+    max-width:90%;
+    padding:12px;
+    border-radius:25px;
+    border:2px solid #0d47a1;
+    font-size:16px;
+}
+
+/* Cards */
+
+.container{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+    padding-bottom:40px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.4s;
+    display:flex;
+    flex-direction:column;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    color:#0d47a1;
+    margin-bottom:15px;
+}
+
+.card h3{
+    margin-top:15px;
+    color:#1565c0;
+}
+
+.card ul{
+    margin-left:20px;
+    margin-top:8px;
+}
+
+.salary{
+    margin-top:auto;
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:10px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+/* Other Careers */
+
+.other{
+    width:90%;
+    margin:40px auto;
+}
+
+.other h2{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:25px;
+}
+
+.other-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.box{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.15);
+    font-weight:bold;
+    transition:.3s;
+}
+
+.box:hover{
+    background:#0d47a1;
+    color:white;
+}
+
+/* Footer */
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+    line-height:2;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+margin-top:10px;
+}
+
+nav ul li{
+margin:10px;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">AI Career Roadmap</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="2.html">Career</a></li>
+<li><a href="3.html">Skills</a></li>
+<li><a href="4.html">Roadmap</a></li>
+<li><a href="5.html">Apportunities</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>Choose Your AI Career</h1>
+
+<p>Explore different Artificial Intelligence career opportunities and build your future.</p>
+
+</section>
+
+<div class="search">
+
+<input type="text" id="searchBox" placeholder="Search Career">
+
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h2>🤖 AI Developer</h2>
+
+<h3>Role</h3>
+
+<p>Develop intelligent software applications using Artificial Intelligence technologies.</p>
+
+<h3>Skills</h3>
+
+<ul>
+<li>Python</li>
+<li>Java</li>
+<li>JavaScript</li>
+<li>APIs</li>
+<li>Machine Learning</li>
+<li>Problem Solving</li>
+</ul>
+
+<h3>Tools</h3>
+
+<ul>
+<li>TensorFlow</li>
+<li>PyTorch</li>
+<li>VS Code</li>
+<li>GitHub</li>
+</ul>
+
+<div class="salary">Average Salary : ₹6–20 LPA</div>
+
+</div>
+
+<div class="card">
+
+<h2>📊 Data Analyst</h2>
+
+<h3>Role</h3>
+
+<p>Analyze business data to discover meaningful insights and support decision making.</p>
+
+<h3>Skills</h3>
+
+<ul>
+<li>Excel</li>
+<li>SQL</li>
+<li>Python</li>
+<li>Statistics</li>
+<li>Power BI</li>
+</ul>
+
+<h3>Tools</h3>
+
+<ul>
+<li>Tableau</li>
+<li>Power BI</li>
+<li>Pandas</li>
+<li>Excel</li>
+</ul>
+
+<div class="salary">Average Salary : ₹5–12 LPA</div>
+
+</div>
+
+<div class="card">
+
+<h2>⚖ AI Ethicist</h2>
+
+<h3>Role</h3>
+
+<p>Ensure AI systems are fair, transparent, secure and responsible.</p>
+
+<h3>Skills</h3>
+
+<ul>
+<li>Ethics</li>
+<li>AI Policy</li>
+<li>Communication</li>
+<li>Critical Thinking</li>
+</ul>
+
+<h3>Tools</h3>
+
+<ul>
+<li>AI Governance Frameworks</li>
+<li>Documentation Tools</li>
+</ul>
+
+<div class="salary">Average Salary : ₹8–18 LPA</div>
+
+</div>
+
+</div>
+
+<section class="other">
+
+<h2>Other AI Careers</h2>
+
+<div class="other-grid">
+
+<div class="box">Computer Vision Engineer</div>
+
+<div class="box">NLP Engineer</div>
+
+<div class="box">Robotics Engineer</div>
+
+<div class="box">AI Product Manager</div>
+
+<div class="box">Prompt Engineer</div>
+
+<div class="box">Generative AI Engineer</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>AI Career Roadmap Project</h3>
+
+<p><strong>Developed By:</strong> Ms. Ishwari Pawar</p>
+
+<p><strong>College:</strong> K.B.P. Polytechnic, Satara</p>
+
+<p><strong>Course:</strong> AI for Software Development</p>
+
+<p><strong>Date:</strong> 29/06/2026</p>
+
+<p>© 2026 AI Career Roadmap | All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+const search=document.getElementById("searchBox");
+
+const cards=document.querySelectorAll(".card");
+
+search.addEventListener("keyup",function(){
+
+let value=this.value.toLowerCase();
+
+cards.forEach(card=>{
+
+if(card.innerText.toLowerCase().includes(value))
+{
+card.style.display="flex";
+}
+else
+{
+card.style.display="none";
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
